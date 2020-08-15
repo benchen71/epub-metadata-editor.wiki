@@ -25,3 +25,33 @@ HP%SeriesIndex%. %CurrentContents%
 for the Harry Potter series.
 
 WARNING: Using these field tokens could seriously alter your metadata. Use at own risk!
+
+## Command Line Options
+
+EPubMetadataEditorConsole.exe can be used to extract individual fields from an EPUB file. It can therefore be incorporated into BATCH file operations.
+
+EPubMetadataEditorConsole.exe "filename" -extract fieldname
+
+Available fieldnames:
+ Title
+ TitleFileAs
+ Creator
+ CreatorFileAs
+ CreatorRole
+ SecondCreator
+ SecondCreatorFileAs
+ SecondCreatorRole
+ Series
+ SeriesIndex
+ Description
+ Publisher
+ Date
+ Subject
+ Type
+ Format
+ Identifier
+ IdentifierScheme
+ Source
+ Language
+ Cover
+ Version
